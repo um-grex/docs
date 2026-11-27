@@ -71,14 +71,14 @@ Sharing any account information (login/password or SSH private keys) leads to im
 
 * Grex's local RAC calls are issued once a year. They are reviewed by a local Advanced Research Computing Committee and may be scaled according to the availability of resources. The instructions and conditions of this year's RAC are provided on the RAC template document (sent via email when the RAC is announced).
 
-* The 2025/26 Call for applications/renewing Grex HPC resource allocations had been closed on __Dec 12, 2025__. Allocations that were awarded are now in place.
+* The 2026/27 Call for applications/renewing Grex HPC resource allocations is open between Nov 30 and will be closed on __Dec 14, 2026__. Allocations that were awarded are now in place.
 
 ---
 
 <!-- {{< treeview display="tree" />}} -->
 
 <!-- Changes and update:
-* Last revision: July 27, 2026.
+* Last revision: Nov 27, 2026.
 -->
 
 
