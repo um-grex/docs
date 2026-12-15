@@ -5,8 +5,8 @@ title: "Access and Usage Conditions"
 description: "All you need to know for accessing and using Grex."
 titleIcon: "fa-solid fa-id-card"
 categories: ["Information"]
-banner: true
-bannerContent: "Call for applications/renewing Grex HPC resource allocations for __2027__: an email has been sent to all Faculty members with active CCDB account and the deadline is __Dec 14, 2025__."
+banner: false
+#bannerContent: "Call for applications/renewing Grex HPC resource allocations for __2027__: an email has been sent to all Faculty members with active CCDB account and the deadline is __Dec 14, 2025__."
 #tags: ["Content management"]
 ---
 
@@ -71,12 +71,12 @@ Sharing any account information (login/password or SSH private keys) leads to im
 
 * Grex's local RAC calls are issued once a year. They are reviewed by a local Advanced Research Computing Committee and may be scaled according to the availability of resources. The instructions and conditions of this year's RAC are provided on the RAC template document (sent via email when the RAC is announced).
 
-* The __2026/27__ Call for applications/renewing Grex HPC resource allocations is open between __Nov 30, 2026__ and will be closed on __Dec 14, 2026__. 
+* The __2026/27__ Call for applications/renewing Grex HPC resource allocations closed on __Dec 14, 2026__. We are reviewing the applications and will announce result in the coming weeks. 
 
 <!-- Allocations that were awarded are now in place.  -->
 
-* [RAC-Request-template](/rac-templates/2026-27-Grex-RAC-Request-template.docx)
-* [Overview of Grex RAC Call-2027](/rac-templates/Overview-of-Grex-RAC-Call-2027.pdf)
+<!-- * [RAC-Request-template](/rac-templates/2026-27-Grex-RAC-Request-template.docx)
+* [Overview of Grex RAC Call-2027](/rac-templates/Overview-of-Grex-RAC-Call-2027.pdf) -->
 
 ---
 
