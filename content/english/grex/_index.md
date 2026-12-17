@@ -104,6 +104,7 @@ The current compute nodes available on Grex are listed in the following table:
 | AMD<br/>EPYC 7402P[^6]   |  2    | **24**    | 240 GB   | nVidia A30        | **2**     | 24 GB    | EDR 100GB/s              |
 | AMD<br/>EPYC 7543P[^7]   |  2    | **32**    | 480 GB   | nVidia A30        | **2**     | 24 GB    | EDR 100GB/s              |
 | AMD<br/>EPYC 9334[^3]    |  1    | **64**    | 370 GB   | nVidia L40S       | **2**     | 48 GB    | HDR 200GB/s              |
+| NVIDIA RTX PRO 6000      |  3    | **64**    | 370 GB   | RTX PRO 6000      | **2**     | 96 GB    | HDR 200GB/s              |
 
 [^1]: CPU nodes available for all users (of these, five are contributed by a group of CHRIM researchers).
 [^2]: CPU nodes contributed by Prof. M. Cordeiro (Department of Agriculture).
@@ -116,11 +117,11 @@ The current compute nodes available on Grex are listed in the following table:
 <!--
 | Hardware            | Number of nodes | CPUs/Node | Mem/Node | Network |
 | :-------:           | :-------------: | :-------: | :------: | :-----: |
-| Intel CPU           | 12              | **40**    | 384 GB   | EDR 100GB/s IB interconnect |
-| Intel 6230R         | 42              | **52**    | 188 GB   | EDR 100GB/s IB interconnect |
-| AMD EPYC 9654       | 27              | **192**   | 750 GB   | HDR 200GB/s IB interconnect |
-| AMD EPYC 9654       |  3              | **192**   | 1500 GB  | HDR 200GB/s IB interconnect |
-| AMD EPYC 9634[^2]   |  5              | **168**   | 1500 GB  | HDR 100GB/s IB interconnect |
+| Intel CPU           |  12             | **40**    | 384 GB   | EDR 100GB/s IB interconnect |
+| Intel 6230R         |  42             | **52**    | 188 GB   | EDR 100GB/s IB interconnect |
+| AMD EPYC 9654       |  27             | **192**   | 750 GB   | HDR 200GB/s IB interconnect |
+| AMD EPYC 9654       |   3             | **192**   | 1500 GB  | HDR 200GB/s IB interconnect |
+| AMD EPYC 9634[^2]   |   5             | **168**   | 1500 GB  | HDR 100GB/s IB interconnect |
 | Intel Xeon 5560[^1] | 312             | **12**    |  48 GB   | QDR 40GB/s IB interconnect  |
 [^1]: Original Grex nodes: **slated for decommission in the near furure**
 -->
